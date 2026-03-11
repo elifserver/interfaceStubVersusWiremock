@@ -1,7 +1,7 @@
-# WireMock vs Interface-Based Stubs — Conference Demo
+# WireMock vs Interface-Based Stubs
 
 > **Talk:** *"WireMock vs Interface-Based Stubs: Rethinking Integration Testing"*
-> A practical Spring Boot demo for meetups and conferences.
+> A practical Spring Boot demo
 
 ---
 
